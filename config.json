@@ -1,0 +1,12 @@
+{
+  "beta0": -3.0,
+  "betas": {
+    "x1_scaling": 1.0,
+    "x2_workflow": 1.5,
+    "x3_objectives": 1.0,
+    "x4_leadership": 1.2,
+    "x5_best_practices": 1.0,
+    "x6_budget_share": 0.8,
+    "x7_functions_coverage": 0.7
+  }
+}
